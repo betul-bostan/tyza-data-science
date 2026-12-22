@@ -3,22 +3,45 @@
 
 A collection of hands-on data science practices developed as part of the Türkiye Yapay Zekâ Akademisi (TYZA) Data Science course.
 
-The repository focuses on exploring, preparing, analyzing, visualizing, and interpreting real-world datasets using Python.
+The repository focuses on data exploration, preprocessing, visualization, exploratory data analysis, and business-oriented interpretation using Python.
 
 ## Project Overview
 
-The main objective of this repository is to develop practical data science and analytical problem-solving skills through instructor-guided exercises.
+The main objective of this repository is to develop practical data science and analytical problem-solving skills through instructor-guided exercises, personal study notes, and a final e-commerce data analysis assignment.
 
-The course covers fundamental data analysis techniques and their applications to real-world datasets.
+## Repository Structure
+
+| File / Directory | Description |
+|---|---|
+| `01_data_science_fundamentals.ipynb` | Fundamental data science practices |
+| `02_ecommerce_eda.ipynb` | E-commerce data preprocessing and exploratory data analysis |
+| `03_final_assignment.ipynb` | Business-oriented final data analysis assignment |
+| `data/` | Original and preprocessed datasets |
+
+## Dataset
+
+The project uses an e-commerce dataset containing order, customer, product, payment, delivery, and satisfaction information.
+
+- Original dataset: 1,428 records
+- Preprocessed dataset: 1,118 records
+- Original features: 18
+- Analysis period: January 2024 – December 2025
+
+The original and preprocessed datasets are available in the `data/` directory.
 
 ## Main Learning Areas
 
 - Data exploration and understanding
 - Data cleaning and preprocessing
-- Data manipulation
+- Missing value analysis
+- Duplicate record handling
+- Outlier detection using IQR
+- Data manipulation and aggregation
 - Exploratory data analysis (EDA)
+- Statistical analysis
+- Correlation analysis
 - Data visualization
-- Interpretation of analytical results
+- Business-oriented interpretation
 
 ## Data Analysis Workflow
 
@@ -27,46 +50,79 @@ The course covers fundamental data analysis techniques and their applications to
 3. Identify data quality issues
 4. Clean and preprocess the data
 5. Perform exploratory data analysis
-6. Create meaningful data visualizations
-7. Interpret and document the findings
+6. Calculate performance metrics
+7. Create meaningful visualizations
+8. Interpret and document the findings
+
+## Final Assignment
+
+The final assignment focuses on identifying commercial performance, customer satisfaction, sales trends, and potential business opportunities through five analytical problems.
+
+### Analysis Topics
+
+1. Category-Based Performance Analysis
+2. City-Based Growth Potential Analysis
+3. Payment Method Performance Analysis
+4. Time-Series Sales Analysis
+5. City-Category Combination Analysis
+
+### Key Findings
+
+- Electronics generated the highest total revenue.
+- Cosmetics achieved the highest average customer rating.
+- Istanbul was the leading city in terms of total revenue.
+- Samsun, Gaziantep, and Kayseri were identified as potential growth candidates.
+- Credit Card generated the highest total revenue among payment methods.
+- Cash on Delivery achieved the highest customer satisfaction.
+- Digital Wallet generated the highest average order value.
+- May 2025 recorded both the highest order volume and total revenue.
+- Istanbul-Electronics was the highest-revenue city-category combination.
+
+The final assignment includes five analytical problems, eight data visualizations, and business-oriented interpretations.
 
 ## Technologies
 
 - Python
+- Pandas
+- Matplotlib
+- Seaborn
 - Google Colab
 - Jupyter Notebook
 
 ## Running the Notebooks
 
-1. Open the notebook files (.ipynb) in Google Colab.
+1. Open the notebook files (`.ipynb`) in Google Colab.
 2. Install the required libraries if necessary.
-3. Load the corresponding dataset.
+3. Load the corresponding datasets from the `data/` directory or the provided GitHub URLs.
 4. Execute the notebook cells sequentially.
 
 ## Course Information
 
 - **Academy:** Türkiye Yapay Zekâ Akademisi (TYZA)
+- **Program:** Data Science and Machine Learning Bootcamp
 - **Course:** Data Science
-- **Instructor:** [Kaan Can Yılmaz](https://turkiyeyapayzekaakademisi.com/instructors/1)
-- **Platform:** [Türkiye Yapay Zekâ Akademisi](https://turkiyeyapayzekaakademisi.com/)
-- **Status:** In Progress
+- **Instructor:** Kaan Can Yılmaz
+- **Platform:** Türkiye Yapay Zekâ Akademisi
+- **Course Status:** Completed
 
 ## Future Improvements
 
-- Add new notebooks throughout the course
-- Document dataset sources and characteristics
-- Expand exploratory data analysis practices
-- Add additional data visualizations
-- Improve the interpretation and documentation of findings
-- Document repository structure and dependencies
+- Improve analysis reproducibility
+- Develop interactive data visualizations
+- Extend business-oriented analytical approaches
+- Explore predictive analytics
+- Apply machine learning techniques to e-commerce data
 
 ## Educational Purpose
 
-This repository was created for educational and portfolio purposes. The notebooks document my practical learning process through instructor-guided exercises completed during the course.
+This repository was created for educational and portfolio purposes.
+
+It documents my practical learning process through instructor-guided exercises, additional personal notes, and a final data analysis assignment completed during the course.
+
+The results are based on the preprocessed dataset. Data cleaning and outlier removal may influence the analytical findings.
 
 ## Author
 
 **Betül Bostan**
 
 - [GitHub](https://github.com/betul-bostan)
-- [LinkedIn](https://www.linkedin.com/in/bet%C3%BCl-bostan-2105942b2/)
