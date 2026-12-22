@@ -1,4 +1,3 @@
-
 # TYZA Data Science Practices
 
 A collection of hands-on data science practices developed as part of the Türkiye Yapay Zekâ Akademisi (TYZA) Data Science course.
@@ -11,29 +10,36 @@ The main objective of this repository is to develop practical data science and a
 
 ## Repository Structure
 
-| File / Directory | Description |
+| File | Description |
 |---|---|
 | `01_data_science_fundamentals.ipynb` | Fundamental data science practices |
 | `02_ecommerce_eda.ipynb` | E-commerce data preprocessing and exploratory data analysis |
 | `03_final_assignment.ipynb` | Business-oriented final data analysis assignment |
-| `data/` | Original and preprocessed datasets |
+| `e_ticaret_veri_seti.csv` | Original e-commerce dataset |
+| `README.md` | Repository documentation |
 
 ## Dataset
 
 The project uses an e-commerce dataset containing order, customer, product, payment, delivery, and satisfaction information.
 
-- Original dataset: 1,428 records
-- Preprocessed dataset: 1,118 records
-- Original features: 18
-- Analysis period: January 2024 – December 2025
+- **Original dataset:** 1,428 records
+- **Preprocessed dataset:** 1,118 records
+- **Original features:** 18
+- **Analysis period:** January 2024 – December 2025
 
-The original and preprocessed datasets are available in the `data/` directory.
+The original dataset is available in the repository root.
+
+The preprocessed dataset is generated during notebook execution through data cleaning, missing value handling, duplicate removal, and outlier detection.
+
+- **Dataset:** [e_ticaret_veri_seti.csv](./e_ticaret_veri_seti.csv)
+- **Dataset Source:** [Türkiye Yapay Zekâ Akademisi – Data Science](https://github.com/turkiyeyapayzekaakademisi/Data-Science)
 
 ## Main Learning Areas
 
 - Data exploration and understanding
 - Data cleaning and preprocessing
 - Missing value analysis
+- Data type conversion
 - Duplicate record handling
 - Outlier detection using IQR
 - Data manipulation and aggregation
@@ -51,7 +57,7 @@ The original and preprocessed datasets are available in the `data/` directory.
 4. Clean and preprocess the data
 5. Perform exploratory data analysis
 6. Calculate performance metrics
-7. Create meaningful visualizations
+7. Create meaningful data visualizations
 8. Interpret and document the findings
 
 ## Final Assignment
@@ -78,7 +84,7 @@ The final assignment focuses on identifying commercial performance, customer sat
 - May 2025 recorded both the highest order volume and total revenue.
 - Istanbul-Electronics was the highest-revenue city-category combination.
 
-The final assignment includes five analytical problems, eight data visualizations, and business-oriented interpretations.
+The final assignment includes five analytical problems, eight data visualizations, performance comparisons, and business-oriented interpretations.
 
 ## Technologies
 
@@ -91,10 +97,13 @@ The final assignment includes five analytical problems, eight data visualization
 
 ## Running the Notebooks
 
-1. Open the notebook files (`.ipynb`) in Google Colab.
-2. Install the required libraries if necessary.
-3. Load the corresponding datasets from the `data/` directory or the provided GitHub URLs.
-4. Execute the notebook cells sequentially.
+1. Clone or download this repository.
+2. Open the notebook files (`.ipynb`) in Google Colab or Jupyter Notebook.
+3. Install the required libraries if necessary.
+4. Upload the original `e_ticaret_veri_seti.csv` dataset from the repository root to the working environment.
+5. Execute the notebook cells sequentially.
+
+The data preprocessing steps generate the cleaned datasets required for subsequent analyses.
 
 ## Course Information
 
@@ -109,6 +118,7 @@ The final assignment includes five analytical problems, eight data visualization
 
 - Improve analysis reproducibility
 - Develop interactive data visualizations
+- Build business intelligence dashboards
 - Extend business-oriented analytical approaches
 - Explore predictive analytics
 - Apply machine learning techniques to e-commerce data
@@ -117,9 +127,13 @@ The final assignment includes five analytical problems, eight data visualization
 
 This repository was created for educational and portfolio purposes.
 
-It documents my practical learning process through instructor-guided exercises, additional personal notes, and a final data analysis assignment completed during the course.
+It documents my practical learning process through instructor-guided exercises, additional personal notes, and a final data analysis assignment completed during the Türkiye Yapay Zekâ Akademisi Data Science course.
 
-The results are based on the preprocessed dataset. Data cleaning and outlier removal may influence the analytical findings.
+The analytical results are based on the preprocessed dataset. Data cleaning and outlier removal may influence the findings.
+
+## Acknowledgements
+
+Special thanks to Türkiye Yapay Zekâ Akademisi and course instructor Kaan Can Yılmaz for the educational materials, datasets, and practical guidance provided throughout the course.
 
 ## Author
 
